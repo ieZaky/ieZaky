@@ -43,7 +43,7 @@ jobs:
       - name: Streak card
         uses: DenverCoder1/github-readme-streak-stats@v1
         with:
-          options: user=${{ github.repository_owner }}&theme=transparent&hide_border=true&timezone=Asia/Riyadh&disable_animations=true&ring=2ea043&fire=2ea043&currStreakNum=2ea043
+          options: user=${{ github.repository_owner }}&theme=transparent&hide_border=true&timezone=Asia/Riyadh&disable_animations=true&ring=2ea043&fire=2ea043&currStreakNum=2ea043&sideNums=2ea043
           path: profile/streak.svg
           token: ${{ secrets.README_STATS_TOKEN || secrets.GITHUB_TOKEN }}
 
