@@ -28,7 +28,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&show=prs_merged,reviews&rank_icon=github&theme=transparent&hide_border=true&title_color=2ea043&icon_color=2ea043&ring_color=2ea043
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&show=prs_merged,reviews&theme=radical&hide_border=true&border_radius=10
           path: profile/stats.svg
           token: ${{ secrets.README_STATS_TOKEN || secrets.GITHUB_TOKEN }}
 
@@ -36,14 +36,14 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&theme=transparent&hide_border=true&title_color=2ea043
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&theme=radical&hide_border=true&border_radius=10
           path: profile/top-langs.svg
           token: ${{ secrets.README_STATS_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Streak card
         uses: DenverCoder1/github-readme-streak-stats@v1
         with:
-          options: user=${{ github.repository_owner }}&theme=transparent&hide_border=true&timezone=Asia/Riyadh&disable_animations=true&ring=2ea043&fire=2ea043&currStreakNum=2ea043&sideNums=2ea043
+          options: user=${{ github.repository_owner }}&theme=radical&hide_border=true&border_radius=10&timezone=Asia/Riyadh
           path: profile/streak.svg
           token: ${{ secrets.README_STATS_TOKEN || secrets.GITHUB_TOKEN }}
 
